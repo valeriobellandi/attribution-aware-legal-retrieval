@@ -1,0 +1,19 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[utf8]{inputenc}
+\usepackage[margin=28mm]{geometry}
+\usepackage{amsmath}
+\usepackage[hidelinks]{hyperref}
+\title{Who Said What in a Judgment?\\Attribution-Aware Retrieval over Italian Constitutional Court Decisions}
+\author{}
+\date{Working draft}
+\begin{document}
+\maketitle
+\begin{abstract}
+A legal search engine can return the right judgment and still cite a party's objection as evidence that the court accepted it. We propose to study this failure using pairs of Italian queries that concern the same issue but ask about different speakers or procedural acts. Two published judgments illustrate why a paragraph identifier alone can be insufficient and why evidence sometimes spans paragraphs. The planned experiment compares text reranking with two representations of the same predicted relations: a textual serialization and a graph. The pilot will assess whether independent annotators can identify sufficient evidence and how often strong text baselines confuse attribution.
+\end{abstract}
+\input{paper/study}
+\bibliographystyle{plain}
+\bibliography{paper/references}
+\end{document}
