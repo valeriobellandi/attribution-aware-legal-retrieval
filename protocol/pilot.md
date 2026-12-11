@@ -1,0 +1,15 @@
+# Protocollo del pilota
+
+**Ipotesi.** A parità di candidati e di testo disponibile, modellare autore, questione, atto e polarità riduce gli scambi tra eccezione sollevata ed eccezione accolta. Un rigetto dell’eccezione e il rigetto della questione di merito sono eventi distinti.
+
+**Campione.** Obiettivo esplorativo di 50 sentenze e 15 coppie di quesiti. Nel frame 2015–2024 individuare le sentenze in via incidentale usando i metadati, verificando il filtro su 10 record. Ordinare gli ECLI entro anno per SHA-256 di 'pilot-v1:' concatenato all'ECLI. Selezionare cinque sentenze per anno. Annotare anche i casi senza eccezioni. Se le coppie contrastive sono rare, costruire un secondo insieme arricchito per tema, con denominatore e risultati separati. Le due decisioni usate nella demo sono escluse dal test.
+
+**Unità.** Associare a ogni quesito una questione specifica, un soggetto e un atto. Ogni giudizio di rilevanza si riferisce alla coppia quesito–decisione. Conservare tutti i passaggi indispensabili a provare l'attribuzione. Il soggetto può essere parte, giudice rimettente, Corte decidente o autorità citata. Distinguere eccezione sollevata, accolta, respinta, assorbita ed esito indeterminabile. Annotare il soggetto che parla anche nel discorso indiretto. L'assenza di un esito leggibile resta indeterminata.
+
+**Annotazione.** Due giuristi lavorano indipendentemente sul testo integrale, senza vedere gli output dei sistemi. Registrare ECLI, query_id, issue_id, actor, act, polarity, relevance, evidence_ids, note. Congelare le prime annotazioni, calcolare kappa per la rilevanza binaria e F1 per i passaggi selezionati, quindi registrare separatamente il giudizio concordato. Una pronuncia può rispondere a entrambi i quesiti con evidenze differenti.
+
+**Esperimento.** BM25 e retriever denso per la generazione dei candidati; stesso pool per cross-encoder, cross-encoder con relazioni serializzate e reranker con grafo. Usare relazioni predette dal testo al test. Un grafo costruito da annotazioni esperte è soltanto un limite superiore. Tenere uniti quesiti gemelli e procedimenti collegati nello split; escludere massime e metadati con esito esplicito dagli input. Scegliere parametri sullo sviluppo.
+
+**Misure.** nDCG@10 sui documenti; errori di attribuzione nei primi cinque divisi per i risultati esaminati; sufficienza dell'insieme dei passaggi sui documenti recuperati pertinenti. Per coppie contrastive misurare anche la quota in cui entrambe le risposte hanno evidenza corretta. Riportare copertura dei giudizi, conteggi assoluti e incertezza campionando per coppia. Presentare separatamente errori di soggetto, polarità, questione e citazione di altra pronuncia.
+
+**Decisione dopo il pilota.** Se dagli esami indipendenti emergono disaccordi sistematici, rivedere le definizioni prima di ampliare il campione. Se una baseline testuale già risolve i contrasti, riportarlo e verificare quali casi restano aperti. Il pilota serve a stimare la difficoltà e il costo di annotazione.

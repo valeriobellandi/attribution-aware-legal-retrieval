@@ -1,0 +1,38 @@
+[
+  {
+    "id": "2019:30-party",
+    "ecli": "ECLI:IT:COST:2019:30",
+    "source": "https://www.cortecostituzionale.it/scheda-pronuncia/2019/30",
+    "section": "Considerato in diritto",
+    "paragraph": "4.2",
+    "summary_it": "L’INPS sostiene che il mancato riferimento alla tempestiva domanda amministrativa incida sulla rilevanza della questione.",
+    "role": "party"
+  },
+  {
+    "id": "2019:30-court",
+    "ecli": "ECLI:IT:COST:2019:30",
+    "source": "https://www.cortecostituzionale.it/scheda-pronuncia/2019/30",
+    "section": "Considerato in diritto",
+    "paragraph": "4.2",
+    "summary_it": "La Corte respinge questa eccezione dell’INPS.",
+    "role": "court"
+  },
+  {
+    "id": "2023:143-party",
+    "ecli": "ECLI:IT:COST:2023:143",
+    "source": "https://www.cortecostituzionale.it/stampa-pdf-pronuncia/2023/143",
+    "section": "Considerato in diritto",
+    "paragraph": "4",
+    "summary_it": "I ricorrenti eccepiscono l’inammissibilità per la precedente decisione sulla questione.",
+    "role": "party"
+  },
+  {
+    "id": "2023:143-court",
+    "ecli": "ECLI:IT:COST:2023:143",
+    "source": "https://www.cortecostituzionale.it/stampa-pdf-pronuncia/2023/143",
+    "section": "Considerato in diritto",
+    "paragraph": "5",
+    "summary_it": "La Corte respinge l’eccezione basata sulla precedente decisione.",
+    "role": "court"
+  }
+]
