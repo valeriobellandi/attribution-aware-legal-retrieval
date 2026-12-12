@@ -1,0 +1,13 @@
+# Scheda per i giuristi
+
+Per la calibrazione comune usare le sentenze 30/2019 e 143/2023 già discusse nel protocollo. Le valutazioni indipendenti iniziano sulle 50 altre sentenze. Ciascun annotatore riceve la propria scheda, il testo e queste istruzioni. Il coordinatore conserva i risultati dei sistemi fino alla consegna delle due schede.
+
+Ogni riga presenta un quesito, una sentenza e i campi da compilare. Il file A e il file B contengono le stesse righe in ordine diverso. L'identificativo ECLI individua i tre file di testo in sections. La scheda integrale della Corte è raggiungibile dall'indirizzo https://www.cortecostituzionale.it/scheda-pronuncia/ANNO/NUMERO.
+
+1. Leggere il quesito e controllare chi deve aver formulato la tesi o deciso la questione. Esaminare fatto, diritto e dispositivo. La sezione in cui compare una frase da sola non identifica il soggetto.
+2. Assegnare relevance = 1 se il testo consente di rispondere al quesito, 0 se è irrilevante, U se l'attribuzione resta indeterminata. Lasciare vuoto solo per le righe ancora da esaminare. Spiegare U nel campo note. Un documento può essere pertinente per entrambi i membri di una coppia.
+3. Per i pertinenti, compilare issue (breve descrizione), actor (parte, rimettente, Corte decidente, autorità citata, altro), act (es. eccepire, chiedere, accogliere, respingere, riservare) e polarity (affermazione, negazione, indeterminata). Precisare in note il soggetto effettivo in presenza di più parti. Una questione assorbita si codifica con act = assorbire.
+4. Registrare il minimo insieme di passaggi sufficiente a sostenere la risposta. Gli offset sono indici di caratteri Unicode a base zero, con estremo finale escluso, nel singolo file di sezione UTF-8. Il formato di evidence_sets_json è una lista di alternative. Ogni alternativa è una lista di terne [sezione, inizio, fine]. Esempio di sola sintassi: [[["fatto",10,70],["diritto",130,200]]]. Qui servono entrambi i passaggi. Se gli offset sono difficili da rilevare, riportare in note l'estratto esatto e il punto numerato, affinché il coordinatore converta e verifichi gli offset prima di chiudere l'annotazione.
+5. Conservare separatamente i giudizi originali. Il coordinatore unisce le due schede su (query_id, ecli) e risolve i disaccordi dopo avere misurato l'accordo. Evitare di consultare il ranking durante l'annotazione.
+
+Testi di origine: Corte costituzionale, Archivio delle pronunce, CC BY-SA 3.0 secondo il portale https://dati.cortecostituzionale.it/Scarica_i_dati/Scarica_i_dati. Nei file derivati sono state estratte tre sezioni, decodificate le entità HTML residue e uniformati gli a capo. La pubblicazione ufficiale rimane raggiungibile con l'ECLI.

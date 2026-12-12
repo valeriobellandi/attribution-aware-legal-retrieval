@@ -1,6 +1,6 @@
-"""Draw the 2015–2024 pilot from the Court's two official uncompressed XML exports.
+"""Draw the 2015–2024 pilot from the Court's official XML exports or nested annual ZIP bundles.
 
-Usage: python3 scripts/sample_pilot.py pronunce.xml massime.xml > pilot.json
+Usage: python3 scripts/sample_pilot.py Archivio.zip ArchivioMassime.zip > pilot.json
 Download the 2001–present files for both archives. Retain the source files and
 their retrieval dates with the output. The JSON includes hashes of both inputs,
 the eligible frame, the draw and unresolved metadata. Review unresolved records
@@ -9,6 +9,8 @@ against the Court before freezing the frame or drawing conclusions.
 import argparse
 from collections import defaultdict
 import hashlib
+import io
+import zipfile
 import json
 from pathlib import Path
 import xml.etree.ElementTree as ET
@@ -31,8 +33,32 @@ def field(node, name):
     return " ".join((node.findtext(name) or "").split()).casefold()
 
 
+def sources(path):
+    if not zipfile.is_zipfile(path):
+        with path.open("rb") as stream:
+            yield stream
+        return
+    with zipfile.ZipFile(path) as outer:
+        for year in YEARS:
+            matches = [n for n in outer.namelist()
+                       if "/" not in n and n.lower().endswith(f"_{year}.zip")]
+            if len(matches) != 1:
+                raise ValueError(f"Expected one annual ZIP for {year} in {path}")
+            with zipfile.ZipFile(io.BytesIO(outer.read(matches[0]))) as inner:
+                names = [n for n in inner.namelist() if n.lower().endswith(".xml")]
+                if len(names) != 1:
+                    raise ValueError(f"Ambiguous annual XML for {year}")
+                with inner.open(names[0]) as stream:
+                    yield stream
+
+
 def records(path):
-    for _, node in ET.iterparse(path, events=("end",)):
+    for stream in sources(path):
+        yield from read_records(stream, path)
+
+
+def read_records(stream, path):
+    for _, node in ET.iterparse(stream, events=("end",)):
         if node.tag != "pronuncia":
             continue
         header = node.find("pronuncia_testata")
@@ -52,6 +78,9 @@ def draw(judgments, headnotes):
             raise ValueError("Expected the massime archive as second argument")
         proceedings[ecli].add(field(header, "tipologia_giudizio"))
 
+    audit_path = Path(__file__).resolve().parents[1] / "data/pilot/metadata_review.json"
+    reviews = {row["ecli"]: row for row in json.loads(audit_path.read_text())}
+    applied = []
     frame = defaultdict(list)
     unresolved = {}
     seen = set()
@@ -65,9 +94,14 @@ def draw(judgments, headnotes):
         if not decision_type:
             unresolved[ecli] = "missing decision type"
             continue
-        if decision_type != "sentenza" or ecli in SEEDS:
+        if decision_type not in {"sentenza", "s"} or ecli in SEEDS:
             continue
         labels = proceedings.get(ecli, set())
+        if ecli in reviews and sorted(labels) == reviews[ecli]["archive_labels"]:
+            applied.append(ecli)
+            if reviews[ecli]["include"]:
+                frame[year].append(ecli)
+            continue
         if len(labels) != 1 or "" in labels:
             unresolved[ecli] = sorted(labels)
             continue
@@ -87,7 +121,7 @@ def draw(judgments, headnotes):
     return {"seed": "pilot-v1:", "excluded_development_cases": sorted(SEEDS),
             "inputs": {name: {"name": path.name, "sha256": digest(path)}
                        for name, path in (("pronunce", judgments), ("massime", headnotes))},
-            "years": result, "requires_review": unresolved}
+            "years": result, "reviewed_eclis": sorted(applied), "requires_review": unresolved}
 
 
 if __name__ == "__main__":

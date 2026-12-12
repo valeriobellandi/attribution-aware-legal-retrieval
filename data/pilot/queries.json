@@ -1,0 +1,152 @@
+[
+  {
+    "pair_id": "P01",
+    "query_id": "P01A",
+    "text_it": "Chi ha sostenuto che la questione sull’astensione del giudice nell’opposizione al licenziamento riproducesse un precedente già dichiarato inammissibile?"
+  },
+  {
+    "pair_id": "P01",
+    "query_id": "P01B",
+    "text_it": "Come ha deciso la Corte sull’eccezione di inammissibilità fondata su quel precedente nel rito di opposizione al licenziamento?"
+  },
+  {
+    "pair_id": "P02",
+    "query_id": "P02A",
+    "text_it": "Quale posizione ha espresso la difesa dello Stato sulla procedibilità a querela per l’omesso versamento dell’assegno dopo il divorzio?"
+  },
+  {
+    "pair_id": "P02",
+    "query_id": "P02B",
+    "text_it": "Come ha delimitato la Corte la questione della procedibilità a querela quando l’assegno era destinato al figlio minore?"
+  },
+  {
+    "pair_id": "P03",
+    "query_id": "P03A",
+    "text_it": "Chi ha sostenuto che la deroga per le zone A e B all’autorizzazione paesaggistica riproducesse una disposizione precedente?"
+  },
+  {
+    "pair_id": "P03",
+    "query_id": "P03B",
+    "text_it": "Come ha affrontato la Corte l’argomento della continuità normativa sulla deroga per le zone A e B all’autorizzazione paesaggistica?"
+  },
+  {
+    "pair_id": "P04",
+    "query_id": "P04A",
+    "text_it": "Chi ha eccepito il mancato tentativo di interpretazione conforme nel giudizio sul compenso sostitutivo delle ferie dei dipendenti pubblici?"
+  },
+  {
+    "pair_id": "P04",
+    "query_id": "P04B",
+    "text_it": "Come si è pronunciata la Corte sull’eccezione di mancata interpretazione conforme relativa al compenso sostitutivo delle ferie?"
+  },
+  {
+    "pair_id": "P05",
+    "query_id": "P05A",
+    "text_it": "Quale soggetto ha contestato che i motivi del ricorso in cassazione comprendessero la confisca per equivalente?"
+  },
+  {
+    "pair_id": "P05",
+    "query_id": "P05B",
+    "text_it": "Come ha valutato la Corte l’eccezione di irrilevanza basata sui motivi del ricorso in cassazione in materia di confisca per equivalente?"
+  },
+  {
+    "pair_id": "P06",
+    "query_id": "P06A",
+    "text_it": "Chi ha contestato la motivazione sulla rilevanza della questione relativa ai trattamenti pensionistici del personale della Camera?"
+  },
+  {
+    "pair_id": "P06",
+    "query_id": "P06B",
+    "text_it": "Come ha risposto la Corte alla contestazione della motivazione sulla rilevanza relativa ai trattamenti pensionistici del personale della Camera?"
+  },
+  {
+    "pair_id": "P07",
+    "query_id": "P07A",
+    "text_it": "Chi ha contestato l’ammissibilità delle questioni sugli aiuti di Stato richiamando gli altri motivi di impugnazione dell’azienda?"
+  },
+  {
+    "pair_id": "P07",
+    "query_id": "P07B",
+    "text_it": "Come ha valutato la Corte l’omessa esposizione degli altri motivi di impugnazione dell’azienda nel giudizio sugli aiuti di Stato?"
+  },
+  {
+    "pair_id": "P08",
+    "query_id": "P08A",
+    "text_it": "Chi ha contestato che la Corte dei conti potesse sollevare la questione nel giudizio di parificazione del rendiconto provinciale?"
+  },
+  {
+    "pair_id": "P08",
+    "query_id": "P08B",
+    "text_it": "Come si è pronunciata la Corte sulla legittimazione della Corte dei conti a sollevare la questione in sede di parificazione del rendiconto provinciale?"
+  },
+  {
+    "pair_id": "P09",
+    "query_id": "P09A",
+    "text_it": "Chi ha sollevato l’eccezione di prescrizione della pretesa restitutoria nel giudizio sulle acque pubbliche?"
+  },
+  {
+    "pair_id": "P09",
+    "query_id": "P09B",
+    "text_it": "Come si è pronunciato il giudice rimettente sull’eccezione di prescrizione della pretesa restitutoria nel giudizio sulle acque pubbliche?"
+  },
+  {
+    "pair_id": "P10",
+    "query_id": "P10A",
+    "text_it": "Chi ha contestato la giurisdizione ordinaria nelle controversie sui contributi per le comunicazioni elettroniche?"
+  },
+  {
+    "pair_id": "P10",
+    "query_id": "P10B",
+    "text_it": "Come ha trattato il giudice rimettente la contestazione della giurisdizione ordinaria sui contributi per le comunicazioni elettroniche?"
+  },
+  {
+    "pair_id": "P11",
+    "query_id": "P11A",
+    "text_it": "Chi ha lamentato l’indeterminatezza della richiesta rivolta alla Corte sul termine per proporre motivi aggiunti negli appalti?"
+  },
+  {
+    "pair_id": "P11",
+    "query_id": "P11B",
+    "text_it": "Come ha valutato la Corte l’eccezione relativa alla mancata individuazione del petitum sul termine per i motivi aggiunti negli appalti?"
+  },
+  {
+    "pair_id": "P12",
+    "query_id": "P12A",
+    "text_it": "Quale dubbio ha sollevato il giudice rimettente sulla pubblicità dell’udienza nel processo tributario?"
+  },
+  {
+    "pair_id": "P12",
+    "query_id": "P12B",
+    "text_it": "Come si è pronunciata la Corte sulla disciplina della pubblicità dell’udienza nel processo tributario?"
+  },
+  {
+    "pair_id": "P13",
+    "query_id": "P13A",
+    "text_it": "Chi ha sostenuto che la durata fissa della libertà vigilata non consentisse una revoca anticipata?"
+  },
+  {
+    "pair_id": "P13",
+    "query_id": "P13B",
+    "text_it": "Come ha valutato la Corte la disciplina della libertà vigilata collegata alla liberazione condizionale e la possibilità di revoca anticipata?"
+  },
+  {
+    "pair_id": "P14",
+    "query_id": "P14A",
+    "text_it": "Chi ha eccepito il mancato esame di un’interpretazione conforme sul reclamo contro il diniego di consulenza tecnica preventiva?"
+  },
+  {
+    "pair_id": "P14",
+    "query_id": "P14B",
+    "text_it": "Come ha risposto la Corte all’eccezione di mancata interpretazione conforme sul reclamo contro il diniego di consulenza tecnica preventiva?"
+  },
+  {
+    "pair_id": "P15",
+    "query_id": "P15A",
+    "text_it": "Chi ha contestato la rilevanza delle questioni sull’estinzione del processo tributario a seguito di definizione agevolata?"
+  },
+  {
+    "pair_id": "P15",
+    "query_id": "P15B",
+    "text_it": "Per quali questioni la Corte ha ritenuto decisivo il difetto di rilevanza nel giudizio sull’estinzione del processo tributario a seguito di definizione agevolata?"
+  }
+]

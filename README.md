@@ -16,7 +16,7 @@ Run from the root with Python 3.9 or later:
 python3 scripts/evaluate.py data/paired_queries.json data/example_run.json
 ```
 
-The example ranking deliberately makes one attribution error. Its output illustrates the metric only. The 50-document pilot and expert adjudication are planned.
+The example ranking deliberately makes one attribution error. Its output illustrates the metric only. The [50-decision sample and pilot BM25 run](data/pilot/README.md) are available. Independent expert adjudication is pending.
 
 ## Writing in Overleaf
 

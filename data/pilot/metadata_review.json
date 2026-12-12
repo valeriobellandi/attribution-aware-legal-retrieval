@@ -1,0 +1,83 @@
+[
+  {
+    "ecli": "ECLI:IT:COST:2016:228",
+    "archive_labels": [
+      "giudizio di legittimità costituzionale in via principale + giudizio di legittimità costituzionale in via incidentale"
+    ],
+    "verified_type": "mixed",
+    "include": false,
+    "source": "https://www.cortecostituzionale.it/scheda-pronuncia/2016/228"
+  },
+  {
+    "ecli": "ECLI:IT:COST:2018:2",
+    "archive_labels": [
+      "giudizio su conflitto di attribuzione tra enti + giudizio di legittimita' costituzionale in via incidentale"
+    ],
+    "verified_type": "mixed",
+    "include": false,
+    "source": "https://www.cortecostituzionale.it/scheda-pronuncia/2018/2"
+  },
+  {
+    "ecli": "ECLI:IT:COST:2018:17",
+    "archive_labels": [
+      "giudizio di legittimità costituzionale in via principale + giudizio di legittimità costituzionale in via incidentale"
+    ],
+    "verified_type": "mixed",
+    "include": false,
+    "source": "https://www.cortecostituzionale.it/scheda-pronuncia/2018/17"
+  },
+  {
+    "ecli": "ECLI:IT:COST:2020:4",
+    "archive_labels": [
+      ""
+    ],
+    "verified_type": "incidental",
+    "include": true,
+    "source": "https://www.cortecostituzionale.it/scheda-pronuncia/2020/4"
+  },
+  {
+    "ecli": "ECLI:IT:COST:2020:5",
+    "archive_labels": [
+      ""
+    ],
+    "verified_type": "principal",
+    "include": false,
+    "source": "https://www.cortecostituzionale.it/scheda-pronuncia/2020/5"
+  },
+  {
+    "ecli": "ECLI:IT:COST:2020:208",
+    "archive_labels": [
+      ""
+    ],
+    "verified_type": "principal",
+    "include": false,
+    "source": "https://www.cortecostituzionale.it/scheda-pronuncia/2020/208"
+  },
+  {
+    "ecli": "ECLI:IT:COST:2020:209",
+    "archive_labels": [
+      ""
+    ],
+    "verified_type": "principal",
+    "include": false,
+    "source": "https://www.cortecostituzionale.it/scheda-pronuncia/2020/209"
+  },
+  {
+    "ecli": "ECLI:IT:COST:2021:22",
+    "archive_labels": [
+      "giudizio di legittimità costituzionale in via principale + giudizio di legittimità costituzionale in via incidentale"
+    ],
+    "verified_type": "mixed",
+    "include": false,
+    "source": "https://www.cortecostituzionale.it/scheda-pronuncia/2021/22"
+  },
+  {
+    "ecli": "ECLI:IT:COST:2021:134",
+    "archive_labels": [
+      "giudizio di legittimità costituzionale in via principale + giudizio di legittimità costituzionale in via incidentale"
+    ],
+    "verified_type": "mixed",
+    "include": false,
+    "source": "https://www.cortecostituzionale.it/scheda-pronuncia/2021/134"
+  }
+]
